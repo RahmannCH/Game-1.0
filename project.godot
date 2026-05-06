@@ -13,7 +13,7 @@ config/icon="res://Assets/icon.svg"
 
 [autoload]
 
-SignalBus="*res://Scripts/Core/SignalBus.cs"
+SignalBus="*res://autoloads/SignalBus.cs"
 GameClock="*res://Scripts/Core/GameClock.cs"
 JsonSchemaHandler="*res://Scripts/Core/JsonSchemaHandler.cs"
 AudioManager="*res://Scripts/Audio/AudioManager.cs"

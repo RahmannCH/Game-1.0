@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PalmOilPlantationSim")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b6c1e32ce434717547edece369650423f6c26f8c")]
 [assembly: System.Reflection.AssemblyProductAttribute("PalmOilPlantationSim")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PalmOilPlantationSim")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
