@@ -1,0 +1,17 @@
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\bin\Debug\PalmOilPlantationSim.deps.json
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\bin\Debug\PalmOilPlantationSim.runtimeconfig.json
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\bin\Debug\PalmOilPlantationSim.dll
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\bin\Debug\PalmOilPlantationSim.pdb
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\bin\Debug\GodotSharp.dll
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilPlantationSim.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilPlantationSim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilPlantationSim.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilPlantationSim.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilPlantationSim.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilP.BB72B17B.Up2Date
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilPlantationSim.dll
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\refint\PalmOilPlantationSim.dll
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilPlantationSim.pdb
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\PalmOilPlantationSim.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive\Documents\Game 1.0\.godot\mono\temp\obj\Debug\ref\PalmOilPlantationSim.dll

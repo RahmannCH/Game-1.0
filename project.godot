@@ -1,0 +1,35 @@
+; Engine configuration file.
+; Godot 4.x | PalmOilPlantationSim | C# (.NET 8)
+
+config_version=5
+
+[application]
+
+config/name="PalmOilPlantationSim"
+config/description="2D Pixel Art Palm Oil Plantation Simulator — Godot 4.x C#"
+run/main_scene="res://scenes/main/Main.tscn"
+config/features=PackedStringArray("4.3", "C#", "Forward Plus")
+config/icon="res://Assets/icon.svg"
+
+[autoload]
+
+SignalBus="*res://Scripts/Core/SignalBus.cs"
+GameClock="*res://Scripts/Core/GameClock.cs"
+JsonSchemaHandler="*res://Scripts/Core/JsonSchemaHandler.cs"
+AudioManager="*res://Scripts/Audio/AudioManager.cs"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="PalmOilPlantationSim"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+textures/canvas_textures/default_texture_filter=0
